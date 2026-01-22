@@ -13,7 +13,10 @@ public class Game{
             System.out.println("2.For sicssor");
             System.out.println("3.To exit");
             int x = take.nextInt();//taking input from player
-            if(x==3){
+            if(x>3){
+                System.out.println("Try again wrong input");
+            }
+            else if(x==3){
                 System.out.println("THANK YOU FOR PLAYING");
                 System.out.println("YOUR RESULT:");
                 System.out.println("wins: "+w+" looses "+l+" Draws "+t);
